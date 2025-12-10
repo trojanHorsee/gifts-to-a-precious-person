@@ -1,0 +1,188 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Happy Monkey", serif;
+    color: #ffffff;
+    text-shadow: 0px 0px 3px black;
+
+    background: linear-gradient(135deg, #EFB0C9 0%, #c471ed 100%);
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column; 
+
+    text-align: center;
+
+    width: 100%;
+    min-height: 100vh;
+    
+    gap: 75px;
+    padding-top: 50px;
+}
+
+
+header {
+    display: flex;
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+}
+
+#avatar {
+    width: 195px;
+    max-width: 60%;
+    
+    border: 6px solid #a2d2ff;
+    border-radius: 50%;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+#title-txt{
+    font-size: clamp(1.5rem, 5vw, 4rem);
+    line-height: 1.2;
+}
+
+#name {
+    background-color: #a2d2ff;
+
+    border: none;
+    border-radius: 10px;
+    padding: 4px 10px;
+
+    font-size: clamp(1.5rem, 1.99vw, 4rem);
+    line-height: 1.2;;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+
+    gap: 70px;
+}
+
+.gifts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.gift-txt {
+    font-size: clamp(1rem, 2vw, 3rem);
+}
+
+.gift-img {
+    width: 250px;
+    max-width: 60%;
+    height: 250px;
+    max-height: 60%;
+
+    border: 6px solid #a2d2ff;
+    border-radius: 10px;
+    
+    background-clip: padding-box;
+
+    background-size: cover;
+}
+
+.gift-img-background0 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background1 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background2 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background3 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background4 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background5 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background6 {
+    background-image: url("images/gift-box.jpg");
+}
+
+.gift-img-background0:hover {
+    background-image: url("images/how-much-i-love-u.gif");
+}
+
+.gift-img-background1:hover {
+    background-image: url("images/how-did-i-react-when-the-first-time-i-saw-you.gif");
+}
+
+.gift-img-background2:hover {
+    background-image: url("images/how-person-you-are.gif");
+}
+
+.gift-img-background3:hover {
+    background-image: url("images/does-note-exist.gif");
+}
+
+.gift-img-background4:hover {
+    background-image: url("images/me-in-the-future.gif");
+}
+
+.gift-img-background5:hover {
+    background-image: url("images/us-in-the-future.gif");
+}
+
+.gift-img-background6:hover {
+    background-image: url("images/whats-here.gif");
+}
+
+#secret-words0 {
+    padding-top: 15px;
+    opacity: 0;
+}
+
+#secret-words1 {
+    opacity: 0;
+}
+
+.gift-img-background6:hover ~ #secret-words0 {
+    opacity: 1;
+}
+
+.gift-img-background6:hover ~ #secret-words1 {
+    opacity: 1;
+}
+
+/*.shadow {
+    text-shadow: 0px 0px 3px black;
+}*/
+
+footer {
+    background-color: #a2d2ff;
+
+    padding: 30px;
+}
+
+.temp-border {
+    border: 3px solid blue;
+}
